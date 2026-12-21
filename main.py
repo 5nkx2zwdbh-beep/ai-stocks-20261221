@@ -10,6 +10,7 @@ import os
 from pathlib import Path
 
 # Side first, budget second, tweet last.
+# Revised once by hand: 'quarterly budgets' over 'real money'.
 LINE = ("AI stocks win the next year: corporate FOMO has "
         "quarterly budgets, while Bitcoin is still waiting on "
         "one billionaire's tweet.")
